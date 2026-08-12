@@ -1,0 +1,2 @@
+# This file ensures the logs directory exists in the repository.
+# Notification delivery logs (notifications.log) are written here at runtime.

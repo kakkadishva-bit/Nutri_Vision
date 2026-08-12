@@ -1,0 +1,27 @@
+# =============================================================
+#  NutriVision AI - Git Ignore
+# =============================================================
+
+# Environment files (contain secrets)
+.env
+
+# Firebase service account (contains private key)
+config/firebase-service-account.json
+
+# FCM access token cache
+config/.fcm_access_token_cache.json
+
+# Scheduler state
+cron/.scheduler_state.json
+
+# Log files
+logs/
+*.log
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# IDE files
+.vscode/
+.idea/
